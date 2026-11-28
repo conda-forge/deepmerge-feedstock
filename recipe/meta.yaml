@@ -1,5 +1,5 @@
 {% set name = "deepmerge" %}
-{% set version = "4.0.0" %}
+{% set version = "4.0.1" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/deepmerge-{{ version }}.tar.gz
-  sha256: 948565f2bc9cdb41259a4a23d26638e5840c9e084a343ab279ffd3edcfdf74d3
+  sha256: 202ddf31db72511b14999f3a80e2067c410ee56a32a2030316a9fe529b6d7438
 
 build:
   number: 0
